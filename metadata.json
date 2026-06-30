@@ -1,0 +1,6 @@
+{
+  "name": "LifeSync AI",
+  "description": "AI-powered productivity companion that helps students and professionals plan, prioritize, and complete tasks before deadlines.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
